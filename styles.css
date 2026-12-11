@@ -1040,6 +1040,108 @@ button { font: inherit; color: inherit; }
   background: rgba(176, 141, 87, 0.07);
 }
 
+/* ---------- service: featured cards & combo ---------- */
+.svc--feature {
+  border-color: var(--gold-dim);
+  background: linear-gradient(180deg, rgba(176, 141, 87, 0.07), #fff 58%);
+}
+
+.svc--feature .svc__tag { color: var(--gold); }
+
+.svc p.svc__price .svc__price-sub {
+  display: block;
+  margin-top: 2px;
+  font-family: var(--sans);
+  font-size: 11.5px !important;
+  letter-spacing: 0.01em;
+  color: var(--muted-2) !important;
+}
+
+.combo {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) auto;
+  align-items: center;
+  gap: clamp(20px, 3vw, 44px);
+  margin-top: clamp(22px, 3vw, 34px);
+  padding: clamp(24px, 3vw, 38px) clamp(22px, 3vw, 40px);
+  background: var(--ink);
+  color: var(--ivory);
+}
+
+.combo__body { min-width: 0; }
+
+.combo__eyebrow {
+  font-family: var(--en);
+  font-size: 10px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold-2);
+}
+
+.combo__title {
+  margin-top: 10px;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(21px, 2.5vw, 29px);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--ivory);
+}
+
+.combo__desc {
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 1.9;
+  color: rgba(247, 242, 232, 0.72);
+  max-width: 56ch;
+}
+
+.combo__desc strong { color: var(--ivory); font-weight: 500; }
+
+.combo__price {
+  padding-left: clamp(20px, 3vw, 38px);
+  border-left: 1px solid var(--line-light);
+  text-align: right;
+}
+
+.combo__was {
+  display: block;
+  font-size: 11.5px;
+  letter-spacing: 0.02em;
+  color: rgba(247, 242, 232, 0.48);
+  text-decoration: line-through;
+}
+
+.combo__price strong {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(27px, 3.6vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--gold-2);
+  white-space: nowrap;
+}
+
+.combo__time {
+  display: block;
+  margin-top: 8px;
+  font-size: 11.5px;
+  letter-spacing: 0.02em;
+  color: rgba(247, 242, 232, 0.62);
+}
+
+.combo__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: clamp(4px, 1vw, 10px);
+}
+
+.combo__actions .btn { flex: 0 1 auto; }
+
 .note-line {
   margin-top: 30px;
   padding-left: 14px;
@@ -1117,6 +1219,22 @@ button { font: inherit; color: inherit; }
 }
 
 .price__val { text-align: right !important; white-space: nowrap; }
+
+.price__val .price__sub {
+  display: block;
+  margin-top: 3px;
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--muted-2);
+  white-space: nowrap;
+}
+
+.price__row--feature td { background: rgba(176, 141, 87, 0.09); }
+.price__row--feature td:nth-child(2) { font-weight: 500; }
+.price__row--feature .price__val strong { color: var(--ink); }
+.price__row--feature .price__val .price__sub { color: var(--gold); }
 
 .price__foot {
   display: flex;
@@ -1675,6 +1793,21 @@ button { font: inherit; color: inherit; }
 
   .faq summary { font-size: 14.5px; padding: 18px 2px; }
   .faq details p { padding-right: 12px; }
+
+  /* 한 공간 한 번에 · 커트+자연눈썹 */
+  .combo {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .combo__price {
+    padding-left: 0;
+    padding-top: 16px;
+    border-left: 0;
+    border-top: 1px solid var(--line-light);
+    text-align: left;
+  }
+  .combo__actions { margin-top: 0; }
+  .combo__actions .btn { flex: 1 1 auto; justify-content: center; }
 }
 
 @media (max-width: 420px) {
