@@ -1058,20 +1058,47 @@ button { font: inherit; color: inherit; }
 /* ---------- gallery ---------- */
 .gallery {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
   gap: clamp(12px, 1.8vw, 22px);
 }
 
 .shot { margin: 0; }
 
 /* 실제 사진을 넣을 때: <figure class="shot"><img src="..." alt="..."><figcaption>...</figcaption></figure> */
-.shot > img {
+.shot > img,
+.shot__frame > img {
   display: block;
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   object-position: center 30%;
   background: #e9e4da;
+}
+
+/* 눈썹 전·후 컬라주는 1:1 그대로 — 위·아래 어느 쪽도 잘리지 않게 */
+.shot--brow .shot__frame > img {
+  aspect-ratio: 1 / 1;
+  object-position: center;
+}
+
+.shot__frame {
+  position: relative;
+  background: #e9e4da;
+  border: 1px solid var(--line-soft);
+}
+
+.shot__flag {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 5px 10px 4px;
+  background: rgba(20, 18, 15, 0.72);
+  color: var(--gold-2);
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  line-height: 1.4;
 }
 
 .ph img {
@@ -1141,7 +1168,9 @@ button { font: inherit; color: inherit; }
 }
 
 @media (max-width: 768px) {
-  .shot > img { object-position: center 28%; }
+  .shot > img,
+  .shot__frame > img { object-position: center 28%; }
+  .shot--brow .shot__frame > img { object-position: center; }
 }
 
 /* ---------- location ---------- */
@@ -1457,6 +1486,8 @@ button { font: inherit; color: inherit; }
 @media (max-width: 1080px) {
   .site-header__tel,
   .site-header__kakao { display: none; }
+
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 960px) {
