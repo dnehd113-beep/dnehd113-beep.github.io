@@ -152,10 +152,52 @@
           },
           {
             "@type": "Offer",
+            "price": 38000,
+            "priceCurrency": "KRW",
             "itemOffered": {
               "@type": "Service",
-              "name": "바버 컷",
-              "description": "상담 후 얼굴형과 모발에 맞춰 진행하는 클래식 바버 커트."
+              "name": "원장 커트",
+              "description": "원장이 직접 상담하고 자르는 클래식 바버 커트."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": 65000,
+            "priceCurrency": "KRW",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "원장 커트 + 다운펌",
+              "description": "원장 커트와 다운펌을 함께 진행하는 구성."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": 35000,
+            "priceCurrency": "KRW",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "직원쌤 커트",
+              "description": "직원쌤이 진행하는 커트."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": 90000,
+            "priceCurrency": "KRW",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "일반펌",
+              "description": "직원쌤이 진행하는 일반펌."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": 70000,
+            "priceCurrency": "KRW",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "탈색",
+              "description": "직원쌤이 진행하는 탈색. 회당 금액입니다."
             }
           },
           {
@@ -163,7 +205,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "쉐이빙 & 스타일링",
-              "description": "면도와 마무리 스타일링."
+              "description": "면도와 마무리 스타일링. 금액은 상담 시 안내합니다."
             }
           }
         ]
@@ -171,10 +213,22 @@
       "potentialAction": [
         {
           "@type": "ReserveAction",
-          "name": "네이버 예약",
+          "name": "원장님 네이버 예약",
           "target": {
             "@type": "EntryPoint",
             "urlTemplate": "https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&lang=ko&tab=book&theme=place",
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
+          }
+        },
+        {
+          "@type": "ReserveAction",
+          "name": "직원쌤 네이버 예약",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&lang=ko&tab=book&theme=place",
             "actionPlatform": [
               "http://schema.org/DesktopWebPlatform",
               "http://schema.org/MobileWebPlatform"
@@ -236,7 +290,7 @@
           "name": "예약은 어떻게 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네이버 예약에서 날짜와 시간을 선택하시면 바로 확정됩니다. 카카오톡 채널 '누들브로우'나 전화 010-9159-2745로도 문의하실 수 있습니다. 영업시간은 평일 10:00-20:00, 주말 10:00-19:00이며 주말 마지막 예약은 18:00입니다."
+            "text": "원장 커트·커트 + 다운펌은 원장님 네이버 예약, 직원쌤 커트·일반펌·탈색은 직원쌤 네이버 예약에서 날짜와 시간을 고르시면 바로 확정됩니다. 눈썹 시술과 일반 문의는 카카오톡 채널 '누들브로우'나 전화 010-9159-2745로 주세요. 영업시간은 평일 10:00-20:00, 주말 10:00-19:00이며 주말 마지막 예약은 18:00입니다."
           }
         },
         {
@@ -271,6 +325,7 @@
         <li><a href="#about">브랜드 소개</a></li>
         <li><a href="#services">시술 안내</a></li>
         <li><a href="#price">가격표</a></li>
+        <li><a href="#booking">예약</a></li>
         <li><a href="#location">오시는 길</a></li>
       </ul>
     </nav>
@@ -278,7 +333,7 @@
     <div class="site-header__actions">
       <a class="btn btn--ghost btn--sm site-header__tel" href="tel:+821091592745">010-9159-2745</a>
       <a class="btn btn--ghost btn--sm site-header__kakao" href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">카톡 문의</a>
-      <a class="btn btn--solid btn--sm nav__cta" href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">네이버 예약</a>
+      <a class="btn btn--solid btn--sm nav__cta" href="#booking">예약</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="메뉴 열기">
         <span></span><span></span><span></span>
       </button>
@@ -292,10 +347,12 @@
       <li><a href="#price"><span>03</span>가격표</a></li>
       <li><a href="#gallery"><span>04</span>시술 사진</a></li>
       <li><a href="#location"><span>05</span>오시는 길</a></li>
+      <li><a href="#booking"><span>06</span>예약</a></li>
       <li><a href="#faq"><span>07</span>자주 묻는 질문</a></li>
     </ul>
     <div class="nav-drawer__foot">
-      <a class="btn btn--solid btn--block" href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">네이버 예약 <span aria-hidden="true">→</span></a>
+      <a class="btn btn--solid btn--block" href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">원장님 네이버 예약 <span aria-hidden="true">→</span></a>
+      <a class="btn btn--solid btn--block" href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">직원쌤 네이버 예약 <span aria-hidden="true">→</span></a>
       <a class="btn btn--outline btn--block" href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">카카오톡 문의</a>
       <a class="btn btn--ghost btn--block" href="tel:+821091592745">전화 010-9159-2745</a>
       <a class="link-quiet" href="https://www.threads.com/@noodlebrow" target="_blank" rel="noopener">스레드 @noodlebrow</a>
@@ -318,8 +375,9 @@
       <p class="hero__lead">한 공간에서 완성하는 남자의 인상,<br class="br-m"> 바버컷과 자연눈썹</p>
       <p class="hero__sub">머리카락과 눈썹은 같은 얼굴의 일부입니다. 컷과 눈썹을 따로 다니지 않고, 한 자리에서 같은 방향으로 정돈합니다.</p>
       <div class="hero__cta">
-        <a class="btn btn--stone" href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">네이버 예약 <span class="btn__arrow" aria-hidden="true">→</span></a>
-        <a class="btn btn--line" href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">카톡 문의</a>
+        <a class="btn btn--stone" href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">원장님 예약 <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--line" href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">직원쌤 예약 <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="hero__textlink" href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">카톡 문의</a>
         <a class="hero__textlink" href="#services">시술 안내 보기 <span aria-hidden="true">↓</span></a>
       </div>
 
@@ -358,7 +416,8 @@
           </div>
           <p class="brand-card__body">크게 유행을 따라가기보다, 몇 달이 지나도 손이 편한 머리를 만듭니다. 짧은 머리부터 클래식 바버 스타일까지, 앉아서 상담하고 자르는 것이 기본입니다. 길게 다니시는 단골이 많은 동네 이발관입니다.</p>
           <ul class="brand-card__list">
-            <li>바버 컷</li>
+            <li>원장 커트 · 다운펌</li>
+            <li>직원쌤 커트 · 일반펌 · 탈색</li>
             <li>쉐이빙 &amp; 스타일링</li>
             <li>커트 + 눈썹 패키지 <span class="tag tag--soon">준비 중</span></li>
           </ul>
@@ -429,7 +488,7 @@
       <header class="section__head">
         <p class="eyebrow">02 <span class="rule" aria-hidden="true"></span> 시술 안내</p>
         <h2 class="section__title">무엇을 받으실지 고르세요</h2>
-        <p class="section__lead">눈썹과 헤어는 준비 시간과 진행 방식이 다릅니다. 두 곳의 시술을 나눠 두었으니, 필요한 쪽만 보셔도 됩니다.</p>
+        <p class="section__lead">눈썹과 헤어는 준비 시간과 진행 방식이 다릅니다. 두 곳의 시술을 나눠 두었으니, 필요한 쪽만 보셔도 됩니다. 헤어는 원장님과 직원쌤의 예약이 따로 열려 있으니, 받으실 시술에 맞춰 예약해 주세요.</p>
       </header>
 
       <div class="tabs" data-tabs>
@@ -471,25 +530,77 @@
               <p class="svc__time">1차 시술 후 상담</p>
             </article>
           </div>
+
+          <div class="svc-book">
+            <div class="svc-book__text">
+              <p class="svc-book__label">눈썹 예약 · 문의</p>
+              <p class="svc-book__note">눈썹 시술과 일반 문의는 카카오톡 채널 ‘누들브로우’로 주세요. 커트와 함께 받으시려면 네이버 예약에서 시간을 함께 잡아 드립니다.</p>
+            </div>
+            <div class="svc-book__actions">
+              <a class="btn btn--outline btn--sm" href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">카카오톡 채널 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
         </div>
 
         <div class="tab-panel" id="panel-hair" role="tabpanel" aria-labelledby="tab-hair">
           <div class="svc-grid">
             <article class="svc">
-              <p class="svc__tag">Cut</p>
-              <h3>바버 컷</h3>
-              <p>앉아서 상담하고 자릅니다. 머리 모양과 손질 습관을 먼저 듣고, 몇 달이 지나도 손이 편한 라인으로 잡습니다. 짧은 머리부터 클래식 바버 스타일까지.</p>
+              <p class="svc__tag">원장님 · Cut</p>
+              <h3>원장 커트</h3>
+              <p>원장이 직접 상담하고 자릅니다. 머리 모양과 손질 습관을 먼저 듣고, 몇 달이 지나도 손이 편한 라인으로 잡습니다. 짧은 머리부터 클래식 바버 스타일까지.</p>
+              <p class="svc__price">38,000원</p>
+              <p class="svc__time">상담 후 커트</p>
+            </article>
+            <article class="svc">
+              <p class="svc__tag">원장님 · Cut + Down perm</p>
+              <h3>원장 커트 + 다운펌</h3>
+              <p>커트와 다운펌을 원장이 한 번에 진행합니다. 자라면서 옆머리가 뜨는 편이라면 다운펌까지 함께 잡는 편이 오래갑니다.</p>
+              <p class="svc__price">65,000원</p>
+              <p class="svc__time">커트 + 다운펌</p>
+            </article>
+            <article class="svc">
+              <p class="svc__tag">직원쌤 · Cut</p>
+              <h3>직원쌤 커트</h3>
+              <p>직원쌤이 진행하는 커트입니다. 앉아서 상담하고 자르는 방식은 같고, 예약이 비는 시간대에 더 빠르게 잡으실 수 있습니다.</p>
+              <p class="svc__price">35,000원</p>
+              <p class="svc__time">상담 후 커트</p>
+            </article>
+            <article class="svc">
+              <p class="svc__tag">직원쌤 · Perm</p>
+              <h3>일반펌</h3>
+              <p>직원쌤이 진행하는 일반펌입니다. 머리 길이와 모발 상태를 보고 약과 롤을 정하며, 손질이 편한 방향으로 말아 드립니다.</p>
+              <p class="svc__price">90,000원</p>
+              <p class="svc__time">상담 → 시술</p>
+            </article>
+            <article class="svc">
+              <p class="svc__tag">직원쌤 · Bleach</p>
+              <h3>탈색</h3>
+              <p>직원쌤이 진행하는 탈색입니다. 모발 상태를 먼저 보고 약의 세기와 범위를 정합니다. 금액은 회당 기준입니다.</p>
+              <p class="svc__price">70,000원</p>
+              <p class="svc__time">회당 금액</p>
             </article>
             <article class="svc">
               <p class="svc__tag">Shave</p>
               <h3>쉐이빙 &amp; 스타일링</h3>
               <p>면도와 마무리 스타일링. 커트 후 라인을 정돈하고, 그날의 머리 모양을 잡아 드립니다.</p>
+              <p class="svc__price">상담 후 안내</p>
             </article>
             <article class="svc">
               <p class="svc__tag">Package <span class="tag tag--soon">준비 중</span></p>
               <h3>커트 + 눈썹 패키지</h3>
               <p>커트와 눈썹 시술을 한 번에 예약하는 구성입니다. 한 공간에서 이어서 진행되어 시간을 아낄 수 있습니다. 세부 구성과 금액은 준비 중입니다.</p>
             </article>
+          </div>
+
+          <div class="svc-book">
+            <div class="svc-book__text">
+              <p class="svc-book__label">헤어 예약</p>
+              <p class="svc-book__note">원장 커트·원장 커트 + 다운펌은 <strong>원장님 네이버 예약</strong>, 직원쌤 커트·일반펌·탈색은 <strong>직원쌤 네이버 예약</strong>으로 시간이 열립니다.</p>
+            </div>
+            <div class="svc-book__actions">
+              <a class="btn btn--solid btn--sm" href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">원장님 네이버 예약 <span aria-hidden="true">→</span></a>
+              <a class="btn btn--outline btn--sm" href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">직원쌤 네이버 예약 <span aria-hidden="true">→</span></a>
+            </div>
           </div>
         </div>
       </div>
@@ -504,7 +615,7 @@
       <header class="section__head">
         <p class="eyebrow">03 <span class="rule" aria-hidden="true"></span> 가격표</p>
         <h2 class="section__title">가격 안내</h2>
-        <p class="section__lead">커넥션엠보 자연눈썹은 220,000원입니다. 그 밖의 시술 금액은 범위와 상태에 따라 달라지며, 확정된 금액부터 이 표에 반영합니다.</p>
+        <p class="section__lead">연희동이발관의 커트·펌·탈색은 확정된 금액을 그대로 적었습니다. 누들브로우 커넥션엠보 자연눈썹은 220,000원이고, 그 밖의 눈썹 시술 금액은 눈썹 상태와 범위에 따라 상담 시 안내합니다.</p>
       </header>
 
       <div class="price-wrap">
@@ -554,9 +665,33 @@
             <tr class="price__group"><th colspan="4" scope="rowgroup">연희동이발관 · 헤어</th></tr>
             <tr>
               <td>헤어</td>
-              <td>바버 컷</td>
-              <td>상담 후 커트</td>
-              <td class="price__val"><span class="tag">상담 후 안내</span></td>
+              <td>원장 커트</td>
+              <td>원장님 진행 · 상담 후 커트</td>
+              <td class="price__val"><strong>38,000원</strong></td>
+            </tr>
+            <tr>
+              <td>헤어</td>
+              <td>원장 커트 + 다운펌</td>
+              <td>원장님 진행 · 커트와 다운펌</td>
+              <td class="price__val"><strong>65,000원</strong></td>
+            </tr>
+            <tr>
+              <td>헤어</td>
+              <td>직원쌤 커트</td>
+              <td>직원쌤 진행 · 상담 후 커트</td>
+              <td class="price__val"><strong>35,000원</strong></td>
+            </tr>
+            <tr>
+              <td>헤어</td>
+              <td>일반펌</td>
+              <td>직원쌤 진행</td>
+              <td class="price__val"><strong>90,000원</strong></td>
+            </tr>
+            <tr>
+              <td>헤어</td>
+              <td>탈색</td>
+              <td>직원쌤 진행 · 회당</td>
+              <td class="price__val"><strong>70,000원</strong></td>
             </tr>
             <tr>
               <td>헤어</td>
@@ -575,7 +710,7 @@
       </div>
 
       <div class="price__foot">
-        <p><strong>가격 안내</strong> — 커넥션엠보 자연눈썹은 220,000원이며, 그 밖의 시술 금액은 범위와 상태에 따라 달라집니다. 전화(<a href="tel:+821091592745">010-9159-2745</a>), 카카오톡, 스레드 DM으로 문의하시면 바로 안내드립니다. 확정된 금액은 이 표에 순차 반영됩니다.</p>
+        <p><strong>가격 안내</strong> — 헤어는 원장 커트 38,000원, 원장 커트 + 다운펌 65,000원, 직원쌤 커트 35,000원, 일반펌 90,000원, 탈색 70,000원(회당)입니다. 누들브로우 커넥션엠보 자연눈썹은 220,000원입니다. 표에 없는 시술은 전화(<a href="tel:+821091592745">010-9159-2745</a>), 카카오톡, 스레드 DM으로 문의하시면 바로 안내드립니다.</p>
         <p class="small">결제는 현금·카드, 시술 후 네이버페이도 가능합니다. 자세한 결제 수단은 방문 전 확인해 주세요.</p>
       </div>
     </div>
@@ -677,16 +812,20 @@
     <div class="container booking__inner">
       <p class="eyebrow">06 <span class="rule" aria-hidden="true"></span> 예약</p>
       <h2 class="booking__title">커트와 눈썹,<br class="br-m"> 같은 날로 잡으세요</h2>
-      <p class="booking__lead">네이버 예약에서 원하는 날짜와 시간을 바로 고르실 수 있습니다. 예약과 동시에 확정됩니다. 어떤 시술을 받으실지 정하지 못하셨다면 카카오톡으로 편하게 물어보세요.</p>
+      <p class="booking__lead">원장님과 직원쌤의 네이버 예약이 따로 열려 있습니다. 받으실 시술에 맞는 예약을 고르시면 날짜와 시간을 바로 정하실 수 있고, 예약과 동시에 확정됩니다. 어떤 시술을 받으실지 정하지 못하셨거나 눈썹 시술 문의는 카카오톡으로 편하게 물어보세요.</p>
 
       <div class="booking__actions">
         <a class="btn btn--solid btn--lg" href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">
-          <span class="btn__k">네이버 예약 <span class="btn__arrow" aria-hidden="true">→</span></span>
-          <span class="btn__s">바로 확정 · 실시간 시간 선택</span>
+          <span class="btn__k">원장님 네이버 예약 <span class="btn__arrow" aria-hidden="true">→</span></span>
+          <span class="btn__s">원장 커트 · 커트 + 다운펌</span>
         </a>
-        <a class="btn btn--line btn--lg" href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">
+        <a class="btn btn--solid btn--lg" href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">
+          <span class="btn__k">직원쌤 네이버 예약 <span class="btn__arrow" aria-hidden="true">→</span></span>
+          <span class="btn__s">직원쌤 커트 · 일반펌 · 탈색</span>
+        </a>
+        <a class="btn btn--outline btn--lg" href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">
           <span class="btn__k">카카오톡 문의</span>
-          <span class="btn__s">누들브로우 채널</span>
+          <span class="btn__s">눈썹 시술 · 일반 문의</span>
         </a>
       </div>
 
@@ -697,7 +836,7 @@
         <span class="dot" aria-hidden="true">·</span>
         <span><a class="link-quiet" href="https://joinseoul.com/ko/hosts/bMHhXVROTfU9Wzljl1hV5dj6SWL2" target="_blank" rel="noopener">Join Seoul</a></span>
       </p>
-      <p class="booking__notice">예약 가능한 시술과 시간은 네이버 예약 페이지 기준입니다. 예약 시간 10분 전에 도착하시면 더 여유롭게 진행됩니다.</p>
+      <p class="booking__notice">원장님·직원쌤 예약은 네이버 예약에서 각각 따로 열립니다. 예약 가능한 시술과 시간은 각 예약 페이지 기준이며, 예약 시간 10분 전에 도착하시면 더 여유롭게 진행됩니다.</p>
     </div>
   </section>
 
@@ -732,7 +871,7 @@
         </details>
         <details>
           <summary>예약은 어떻게 하나요?</summary>
-          <p><a href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">네이버 예약</a>에서 날짜와 시간을 고르시면 바로 확정됩니다. 카카오톡 채널(<a href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">누들브로우</a>)이나 전화 <a href="tel:+821091592745">010-9159-2745</a>로도 문의하실 수 있습니다. 평일은 20:00까지, 주말은 19:00까지 영업하며 <strong>주말 마지막 예약은 18:00</strong>입니다.</p>
+          <p><a href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">원장님 네이버 예약</a>(원장 커트·커트 + 다운펌)과 <a href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">직원쌤 네이버 예약</a>(직원쌤 커트·일반펌·탈색)에서 각각 날짜와 시간을 고르시면 바로 확정됩니다. 눈썹 시술과 그 밖의 문의는 카카오톡 채널(<a href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">누들브로우</a>)이나 전화 <a href="tel:+821091592745">010-9159-2745</a>로 주세요. 평일은 20:00까지, 주말은 19:00까지 영업하며 <strong>주말 마지막 예약은 18:00</strong>입니다.</p>
         </details>
       </div>
     </div>
@@ -768,7 +907,8 @@
   <div class="container site-footer__bottom">
     <p>© <span id="year">2026</span> 연희동이발관 × 누들브로우. All rights reserved.</p>
     <p class="site-footer__links">
-      <a href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">네이버 예약</a>
+      <a href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">원장님 예약</a>
+      <a href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">직원쌤 예약</a>
       <a href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">카카오톡</a>
       <a href="http://place.map.kakao.com/60766269" target="_blank" rel="noopener">카카오맵</a>
       <a href="https://maps.google.com/?cid=9745895885245904756" target="_blank" rel="noopener">구글맵</a>

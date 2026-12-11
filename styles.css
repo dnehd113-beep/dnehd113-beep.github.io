@@ -881,6 +881,64 @@ button { font: inherit; color: inherit; }
   color: var(--muted-2) !important;
 }
 
+.svc p.svc__price {
+  margin-top: auto;
+  padding-top: 16px;
+  font-family: var(--serif);
+  font-size: 18px !important;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--ink) !important;
+}
+
+.svc p.svc__price + .svc__time {
+  margin-top: 0;
+  padding-top: 4px;
+}
+
+/* ---------- service panel: booking options ---------- */
+.svc-book {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 28px;
+  margin-top: clamp(16px, 2vw, 22px);
+  padding: clamp(18px, 2.2vw, 26px) clamp(20px, 2.6vw, 30px);
+  background: #fff;
+  border: 1px solid var(--line-soft);
+}
+
+.svc-book__text {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.svc-book__label {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.svc-book__note {
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.svc-book__note strong { font-weight: 500; color: var(--text); }
+
+.svc-book__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.svc-book__actions .btn { flex: 0 1 auto; }
+
 .tag {
   display: inline-block;
   padding: 3px 9px;
@@ -1458,6 +1516,9 @@ button { font: inherit; color: inherit; }
   .hero__textlink { margin-left: 0; width: 100%; }
 
   .site-header__actions .nav__cta { padding: 9px 13px; font-size: 12px; }
+
+  .svc-book { flex-direction: column; align-items: stretch; }
+  .svc-book__actions .btn { flex: 1 1 auto; justify-content: center; }
 
   .gallery { grid-template-columns: 1fr; }
 
