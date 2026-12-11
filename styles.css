@@ -634,7 +634,7 @@ button { font: inherit; color: inherit; }
 }
 .hero__textlink:hover { color: var(--ivory); border-color: var(--gold); }
 
-.hero__inner > .hero__facts {
+.hero__facts {
   grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
