@@ -1218,6 +1218,16 @@ button { font: inherit; color: inherit; }
   background: transparent;
 }
 
+.price__group .price__cash {
+  margin-left: 10px;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--muted-2);
+  white-space: nowrap;
+}
+
 .price__val { text-align: right !important; white-space: nowrap; }
 
 .price__val .price__sub {

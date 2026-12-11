@@ -41,7 +41,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Noto+Serif+KR:wght@400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="styles.css?v=20261211h6">
+<link rel="stylesheet" href="styles.css?v=20261211h7">
 
 <!-- 검색 등록 인증 태그: Google Search Console / 네이버 서치어드바이저에서 받은 메타 태그를 이 자리에 넣으세요 -->
 <!-- <meta name="google-site-verification" content="..."> -->
@@ -81,9 +81,10 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
           "opens": "10:00",
-          "closes": "20:00"
+          "closes": "20:00",
+          "description": "매주 월요일 휴무"
         },
         {
           "@type": "OpeningHoursSpecification",
@@ -124,7 +125,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "커넥션엠보 자연눈썹",
-              "description": "한 올 한 올 눈썹 결을 살려 그려 넣는 자연눈썹 시술. 털보다 더 털처럼 보이는 결과를 목표로 합니다. 기본 시술 1회 200,000원입니다."
+              "description": "한 올 한 올 눈썹 결을 살려 그려 넣는 자연눈썹 시술. 털보다 더 털처럼 보이는 결과를 목표로 합니다. 기본 시술 1회 200,000원이며 금액은 현금가 기준입니다."
             }
           },
           {
@@ -151,6 +152,16 @@
               "@type": "Service",
               "name": "자연눈썹 리터치",
               "description": "기본 시술 후 약 한 달 뒤, 원하시는 분만 추가 방문해 색과 디테일을 보정하는 선택 리터치. 20,000원입니다."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": 290000,
+            "priceCurrency": "KRW",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "헤어라인 컨설팅",
+              "description": "이마 라인과 헤어라인 경계가 옅거나 비어 보이는 부분을 눈썹과 같은 톤으로 정돈하는 헤어라인 반영구 시술. 헤어라인 모양과 이마 비율을 먼저 보고 채울 범위와 방향을 정합니다. 290,000원이며 금액은 현금가 기준입니다."
             }
           },
           {
@@ -191,6 +202,16 @@
               "@type": "Service",
               "name": "직원쌤 커트",
               "description": "직원쌤이 진행하는 커트."
+            }
+          },
+          {
+            "@type": "Offer",
+            "price": 30000,
+            "priceCurrency": "KRW",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "키즈 커트",
+              "description": "아이 머리 커트(Kidz Cut). 앉아 있을 수 있는 시간을 고려해 상담을 짧게 하고 목덜미와 옆머리 라인을 중심으로 정돈합니다. 30,000원입니다."
             }
           },
           {
@@ -311,7 +332,15 @@
           "name": "예약은 어떻게 하나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "원장 커트·커트 + 다운펌·커트 + 자연눈썹 패키지는 원장님 네이버 예약, 직원쌤 커트·일반펌·탈색은 직원쌤 네이버 예약에서 날짜와 시간을 고르시면 바로 확정됩니다. 눈썹 시술과 일반 문의는 카카오톡 채널 '누들브로우'나 전화 010-9159-2745로 주세요. 영업시간은 평일 10:00-20:00, 주말 10:00-19:00이며 주말 마지막 예약은 18:00입니다."
+            "text": "원장 커트·커트 + 다운펌·커트 + 자연눈썹 패키지는 원장님 네이버 예약, 직원쌤 커트·일반펌·탈색은 직원쌤 네이버 예약에서 날짜와 시간을 고르시면 바로 확정됩니다. 눈썹 시술과 일반 문의는 카카오톡 채널 '누들브로우'나 전화 010-9159-2745로 주세요. 영업시간은 화-금 10:00-20:00, 토-일 10:00-19:00이고 매주 월요일은 휴무입니다. 주말 마지막 예약은 18:00입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "휴무일이 언제인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "매주 월요일이 휴무입니다. 화-금은 10:00-20:00, 토-일은 10:00-19:00(마지막 예약 18:00)입니다. 매장 전체 휴무는 따로 없으며, 디자이너마다 휴무일이 다르니 맡기실 디자이너의 휴무일은 예약 전에 확인해 주세요."
           }
         },
         {
@@ -418,7 +447,7 @@
         </div>
         <div>
           <dt>영업시간</dt>
-          <dd>평일 10:00–20:00 · 주말 10:00–19:00 <span class="hero__fact-note">(마지막 예약 18:00)</span></dd>
+          <dd>화–금 10:00–20:00 · 토–일 10:00–19:00 <span class="hero__fact-note">(월요일 휴무 · 마지막 예약 18:00)</span></dd>
         </div>
         <div>
           <dt>문의</dt>
@@ -561,7 +590,16 @@
               <p class="svc__price">20,000원 <span class="svc__price-sub">선택 · 1회 + 리터치 220,000원</span></p>
               <p class="svc__time">기본 시술 후 약 한 달 뒤</p>
             </article>
+            <article class="svc">
+              <p class="svc__tag">Hairline</p>
+              <h3>헤어라인 컨설팅</h3>
+              <p>이마 라인과 헤어라인 경계가 옅거나 비어 보이는 부분을 눈썹과 같은 톤으로 정돈하는 헤어라인 반영구 시술입니다. 헤어라인 모양과 이마 비율을 먼저 보고, 채울 범위와 방향을 정한 뒤 진행합니다.</p>
+              <p class="svc__price">290,000원 <span class="svc__price-sub">현금가 기준</span></p>
+              <p class="svc__time">상담 → 디자인 → 시술</p>
+            </article>
           </div>
+
+          <p class="note-line">눈썹·헤어라인 반영구 시술 금액은 현금가 기준입니다.</p>
 
           <div class="svc-book">
             <div class="svc-book__text">
@@ -596,6 +634,13 @@
               <h3>직원쌤 커트</h3>
               <p>직원쌤이 진행하는 커트입니다. 앉아서 상담하고 자르는 방식은 같고, 예약이 비는 시간대에 더 빠르게 잡으실 수 있습니다.</p>
               <p class="svc__price">35,000원</p>
+              <p class="svc__time">상담 후 커트</p>
+            </article>
+            <article class="svc">
+              <p class="svc__tag">Kidz · Cut</p>
+              <h3>키즈 커트 <span class="tag">Kidz Cut</span></h3>
+              <p>아이 머리 커트입니다. 앉아 있을 수 있는 시간을 고려해 상담을 짧게 하고, 목덜미와 옆머리 라인을 중심으로 정돈합니다.</p>
+              <p class="svc__price">30,000원</p>
               <p class="svc__time">상담 후 커트</p>
             </article>
             <article class="svc">
@@ -667,7 +712,7 @@
       <header class="section__head">
         <p class="eyebrow">03 <span class="rule" aria-hidden="true"></span> 가격표</p>
         <h2 class="section__title">가격 안내</h2>
-        <p class="section__lead">연희동이발관의 커트·펌·탈색과 누들브로우 자연눈썹은 확정된 금액을 그대로 적었습니다. 자연눈썹은 기본 시술 1회 200,000원, 리터치는 원하시는 분만 시술 후 약 한 달 뒤 20,000원입니다. 커트와 자연눈썹을 한 번에 받으시면 230,000원으로, 따로 받으실 때(238,000원)보다 8,000원 저렴합니다.</p>
+        <p class="section__lead">연희동이발관의 커트·펌·탈색과 누들브로우 자연눈썹은 확정된 금액을 그대로 적었습니다. 자연눈썹은 기본 시술 1회 200,000원, 리터치는 원하시는 분만 시술 후 약 한 달 뒤 20,000원, 헤어라인 컨설팅은 290,000원입니다. 키즈 커트는 30,000원입니다. 커트와 자연눈썹을 한 번에 받으시면 230,000원으로, 따로 받으실 때(238,000원)보다 8,000원 저렴합니다. 눈썹·헤어라인 반영구 시술 금액은 현금가 기준입니다.</p>
       </header>
 
       <div class="price-wrap">
@@ -682,7 +727,7 @@
             </tr>
           </thead>
           <tbody>
-            <tr class="price__group"><th colspan="4" scope="rowgroup">누들브로우 · 눈썹</th></tr>
+            <tr class="price__group"><th colspan="4" scope="rowgroup">누들브로우 · 눈썹 &amp; 헤어라인 <span class="price__cash">현금가 기준</span></th></tr>
             <tr>
               <td>눈썹</td>
               <td>자연눈썹 컨설팅</td>
@@ -713,6 +758,12 @@
               <td>선택 · 시술 후 약 한 달 뒤</td>
               <td class="price__val"><strong>20,000원</strong><span class="price__sub">선택 사항</span></td>
             </tr>
+            <tr>
+              <td>헤어라인</td>
+              <td>헤어라인 컨설팅</td>
+              <td>헤어라인 디자인 상담·시술</td>
+              <td class="price__val"><strong>290,000원</strong><span class="price__sub">현금가 기준</span></td>
+            </tr>
 
             <tr class="price__group"><th colspan="4" scope="rowgroup">연희동이발관 · 헤어</th></tr>
             <tr>
@@ -732,6 +783,12 @@
               <td>직원쌤 커트</td>
               <td>직원쌤 진행 · 상담 후 커트</td>
               <td class="price__val"><strong>35,000원</strong></td>
+            </tr>
+            <tr>
+              <td>헤어</td>
+              <td>키즈 커트</td>
+              <td>아이 커트 · Kidz Cut</td>
+              <td class="price__val"><strong>30,000원</strong></td>
             </tr>
             <tr>
               <td>헤어</td>
@@ -764,7 +821,7 @@
       </div>
 
       <div class="price__foot">
-        <p><strong>가격 안내</strong> — 헤어는 원장 커트 38,000원, 원장 커트 + 다운펌 65,000원, 직원쌤 커트 35,000원, 일반펌 90,000원, 탈색 70,000원(회당)입니다. 누들브로우 자연눈썹은 기본 시술 1회 200,000원이고, 리터치는 원하시는 분만 약 한 달 뒤 20,000원에 받으시는 선택 사항입니다(1회 + 리터치 = 220,000원). 원장 커트와 자연눈썹을 한 번에 받으시면 230,000원, 소요 시간은 약 90~110분입니다. 표에 없는 시술은 전화(<a href="tel:+821091592745">010-9159-2745</a>), 카카오톡, 스레드 DM으로 문의하시면 바로 안내드립니다.</p>
+        <p><strong>가격 안내</strong> — 헤어는 원장 커트 38,000원, 원장 커트 + 다운펌 65,000원, 직원쌤 커트 35,000원, 키즈 커트 30,000원, 일반펌 90,000원, 탈색 70,000원(회당)입니다. 누들브로우 자연눈썹은 기본 시술 1회 200,000원, 리터치는 원하시는 분만 약 한 달 뒤 20,000원에 받으시는 선택 사항이며(1회 + 리터치 = 220,000원), 헤어라인 컨설팅은 290,000원입니다. 눈썹·헤어라인 반영구 시술 금액은 현금가 기준입니다. 원장 커트와 자연눈썹을 한 번에 받으시면 230,000원, 소요 시간은 약 90~110분입니다. 표에 없는 시술은 전화(<a href="tel:+821091592745">010-9159-2745</a>), 카카오톡, 스레드 DM으로 문의하시면 바로 안내드립니다.</p>
         <p class="small">남자 자연눈썹·중년 눈썹문신은 눈썹 상태와 시술 범위에 따라 상담 시 안내합니다. 결제는 현금·카드, 시술 후 네이버페이도 가능합니다. 자세한 결제 수단은 방문 전 확인해 주세요.</p>
       </div>
     </div>
@@ -848,10 +905,11 @@
           <div class="loc-block">
             <h3>영업시간</h3>
             <dl class="hours">
-              <div><dt>월 – 금</dt><dd>10:00 – 20:00</dd></div>
+              <div><dt>화 – 금</dt><dd>10:00 – 20:00</dd></div>
               <div><dt>토 – 일</dt><dd>10:00 – 19:00</dd></div>
+              <div><dt>월요일</dt><dd>휴무</dd></div>
             </dl>
-            <p class="small muted">주말(토·일) 마지막 예약은 18:00입니다. 휴무일과 임시 휴무는 지도 정보 또는 전화로 확인해 주세요.</p>
+            <p class="small muted">주말(토·일) 마지막 예약은 18:00입니다.<br>매장 전체 휴무는 따로 없으며, 디자이너마다 휴무일이 다릅니다. 맡기실 디자이너의 휴무일은 예약 전에 확인해 주세요.</p>
           </div>
 
           <div class="loc-block">
@@ -940,12 +998,16 @@
           <p>가능합니다. 원장 커트와 자연눈썹을 한 번에 받으시는 구성은 <strong>230,000원</strong>, 소요 시간은 약 90~110분입니다. 따로 받으시면 원장 커트 38,000원 + 자연눈썹 200,000원 = 238,000원이라, 한 번에 받으시는 편이 8,000원 저렴합니다. 예약 시 함께 요청해 주시면 시간을 맞춰 드립니다.</p>
         </details>
         <details>
+          <summary>휴무일이 언제인가요?</summary>
+          <p>매주 <strong>월요일</strong>이 휴무입니다. 화–금은 10:00–20:00, 토–일은 10:00–19:00(<strong>마지막 예약 18:00</strong>)입니다. 매장 전체 휴무는 따로 없으며, 디자이너마다 휴무일이 다르니 맡기실 디자이너의 휴무일은 예약 전에 확인해 주세요.</p>
+        </details>
+        <details>
           <summary>주차는 어떻게 하나요?</summary>
           <p>주차 가능 여부는 방문 전 전화(<a href="tel:+821091592745">010-9159-2745</a>)로 확인해 주세요.</p>
         </details>
         <details>
           <summary>예약은 어떻게 하나요?</summary>
-          <p><a href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">원장님 네이버 예약</a>(원장 커트·커트 + 다운펌)과 <a href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">직원쌤 네이버 예약</a>(직원쌤 커트·일반펌·탈색)에서 각각 날짜와 시간을 고르시면 바로 확정됩니다. 눈썹 시술과 원장 커트 + 자연눈썹 패키지, 그 밖의 문의는 카카오톡 채널(<a href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">누들브로우</a>)이나 전화 <a href="tel:+821091592745">010-9159-2745</a>로 주세요. 평일은 20:00까지, 주말은 19:00까지 영업하며 <strong>주말 마지막 예약은 18:00</strong>입니다.</p>
+          <p><a href="https://m.booking.naver.com/booking/13/bizes/597856/items/4135202?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">원장님 네이버 예약</a>(원장 커트·커트 + 다운펌)과 <a href="https://m.booking.naver.com/booking/13/bizes/597856/items/6847117?area=pll&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener">직원쌤 네이버 예약</a>(직원쌤 커트·일반펌·탈색)에서 각각 날짜와 시간을 고르시면 바로 확정됩니다. 눈썹 시술과 원장 커트 + 자연눈썹 패키지, 그 밖의 문의는 카카오톡 채널(<a href="http://pf.kakao.com/_Rxdxjvb" target="_blank" rel="noopener">누들브로우</a>)이나 전화 <a href="tel:+821091592745">010-9159-2745</a>로 주세요. 화–금은 20:00까지, 토–일은 19:00까지 영업하며 <strong>주말 마지막 예약은 18:00</strong>입니다. 매주 월요일은 휴무입니다.</p>
         </details>
       </div>
     </div>
@@ -973,7 +1035,7 @@
       </div>
       <div>
         <h3>영업시간</h3>
-        <p>평일 10:00 – 20:00<br>주말 10:00 – 19:00 <span class="muted">(마지막 예약 18:00)</span></p>
+        <p>화–금 10:00 – 20:00<br>토–일 10:00 – 19:00 <span class="muted">(마지막 예약 18:00)</span><br>월요일 휴무</p>
       </div>
     </div>
   </div>
