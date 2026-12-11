@@ -1048,6 +1048,11 @@ button { font: inherit; color: inherit; }
 
 .svc--feature .svc__tag { color: var(--gold); }
 
+/* unified signature card spans the brow grid */
+.svc--wide { grid-column: 1 / -1; }
+.svc--wide p { max-width: 74ch; }
+.svc--wide h3 { font-size: clamp(20px, 2.2vw, 24px); }
+
 .svc p.svc__price .svc__price-sub {
   display: block;
   margin-top: 2px;
