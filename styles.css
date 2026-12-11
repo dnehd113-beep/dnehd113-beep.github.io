@@ -597,6 +597,14 @@ button { font: inherit; color: inherit; }
 }
 .hero__facts a:hover { color: var(--gold-2); }
 
+.hero__fact-note {
+  display: inline-block;
+  font-size: 11.5px;
+  letter-spacing: 0.02em;
+  color: var(--gold-2);
+  opacity: 0.85;
+}
+
 /* ---------- about ---------- */
 .brand-grid {
   display: grid;
